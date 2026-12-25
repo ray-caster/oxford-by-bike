@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Oxford by Bike</title>
+    <meta name="description" content="Ride through a 3D Oxford built from open map data, laser scans and free photographs. Find 101 real curiosities and explore the city from the saddle." />
+    <meta name="theme-color" content="#102535" />
+    <meta property="og:image" content="https://ray-caster.github.io/oxford-by-bike/share.jpg" />
+    <meta property="og:title" content="Oxford by Bike" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="Cycle a real Oxford, built from open maps." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./icon.svg" />
+    <link rel="preload" href="./fonts/IMFELLDoublePica-Regular.latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/Cabin-wdth-wght.latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" crossorigin src="./assets/game-DTmm_GsQ.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/credits-BOTwpbPE.js">
+    <link rel="stylesheet" crossorigin href="./assets/credits-D_mCLheh.css">
+    <link rel="stylesheet" crossorigin href="./assets/game-CCjcVKsv.css">
+    <link rel="canonical" href="https://ray-caster.github.io/oxford-by-bike/" />
+    <meta property="og:url" content="https://ray-caster.github.io/oxford-by-bike/" />
+  </head>
+  <body>
+    <canvas id="view" aria-label="Ride through Oxford"></canvas>
+    <section id="arrival" aria-label="Starting your ride">
+      <div class="imprint">
+        <svg class="engraving" viewBox="0 0 600 162" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round">
+          <defs>
+            <g id="tower"><path d="M0 140V78h-2l2-17 2 12h4l3-15 8-49 8 49 3 15h4l2-12 2 17h-2v62M0 78h34M4 82h26M16 8V3M13 6h7M9 73l8-55 6 55M7 110h20m-22 4h24M6 103V91l3-5 3 5v12zm16 0V91l3-5 3 5v12zM8 139v-17m9 17v-17m9 17v-17"/></g>
+            <g id="row"><path d="M0 68V30l6-6 6 6v38m4 0V10h4v58m4 0V30l6-6 6 6v38m4 0V10h4v58m4 0V30l6-6 6 6v38"/></g>
+            <g id="roof"><path d="M0 41V20L18 0l18 20v21M5 41V22l13-15 13 15v19M13 37V24l5-6 5 6v13zM36 20h22l12-15H22m22 36V25m7 16V25"/></g>
+          </defs>
+          <path d="M2 140h596M36 145h528M128 150h344M260 156h80"/>
+          <use href="#tower" transform="translate(140 12) scale(.91)"/>
+          <use href="#tower" transform="translate(492 45) scale(.68)"/>
+          <use href="#roof" transform="translate(28 99)"/><use href="#roof" transform="translate(94 99)"/><use href="#roof" transform="translate(171 99)"/>
+          <path d="M55 104v-8h7v8m13-3V77l6-16 6 16v24M75 79h12m16 15V72h21v23m-24-23 2-12 3 9 5-15 3 15h6l5-10 2 13M195 104V70l4-12 4 12h17l4-12 3 12v34m-32-30h32m-29 4h26m-24 18V84l4-3 4 3v12m6 0V84l4-3 4 3v12"/>
+          <path d="M239 140v-7h4V84h-4v-6h4v-5h5C250 48 265 27 293 23v-9h-3l10-8 10 8h-3v9c28 4 43 25 45 50h5v5h4v6h-4v49h4v7M300 0v8m-8 15h16m-32 10q24-13 48 0m-62 17c20-26 56-26 76 0m-83 10q45-10 90 0M248 73h104m-109 5h114m-114 6h114m-114 49h114M260 72q5-35 33-49m-16 49q3-37 18-49m45 49q-5-35-33-49m16 49q-3-37-18-49m-5 1v48M255 68h90"/>
+          <use href="#row" transform="translate(249 76) scale(.75 .82)"/><use href="#row" transform="translate(306 76) scale(.75 .82)"/>
+          <path d="M295 132v-24q5-10 10 0v24m-61-32h112M389 140V81h-3v-7h4v-6h39v6h4v7h-3v59m-41-58h41m-41 27h41m-41 5h41m-36-46 4-22 11-11 12 11 4 22m-27-22h23m-12-11V22m-4 5h8m-17 74V90l5-4 5 4v11zm17 0V90l5-4 5 4v11zm-11 39v-13q7-14 14 0v13"/>
+          <use href="#roof" transform="translate(435 99)"/><use href="#roof" transform="translate(521 99) scale(.8 1)"/>
+          <path d="M373 140V92l5-12 5 12v48m91-45V80h7v15m68 3V88h9v10M38 68q7-2 12 5 4-8 12-7m120-31q6-1 10 4 4-7 11-7m227-11q8-3 13 3 4-7 12-7m2 17q7-2 10 3 4-6 10-6"/>
+        </svg>
+        <h1>Oxford <i>by</i> Bike</h1>
+        <div class="depart">
+          <small>Start from</small>
+          <div class="choice">
+            <button class="arrow" aria-label="Previous starting place">‹</button>
+            <button id="start" aria-label="Choose starting place">High Street</button>
+            <button class="arrow" aria-label="Next starting place">›</button>
+          </div>
+          <progress aria-label="Loading Oxford"></progress>
+          <p role="status" id="status">Preparing the ride…</p>
+          <noscript>Enable JavaScript to ride through Oxford.</noscript>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

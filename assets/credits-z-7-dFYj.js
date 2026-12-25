@@ -1,0 +1,1 @@
+import{r as e,t}from"./credits-BOTwpbPE.js";var n=document.querySelector(`main`);await t(n),Object.assign(window,{ready:!0});function r(){e(n,()=>location.assign(`./`)),requestAnimationFrame(r)}r();
